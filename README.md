@@ -1,6 +1,7 @@
 # 두근두근 민정이의 마음을 얻어라
 
-Flask 서버와 여러 페이지로 구성한 웹 미연시 CTF 문제입니다. 화면은 Ren'Py의 기본적인 대화창과 선택지 구성을 따릅니다.
+### 2026 아주대학교 Whois 해킹캠프 출제 문제
+Flask 서버와 여러 페이지로 구성한 웹 미연시 CTF 문제입니다. 
 
 ## 설치와 실행
 
@@ -23,8 +24,6 @@ docker run --rm -p 8080:8080 `
   minyeonsi:latest
 ```
 
-브라우저에서 `http://127.0.0.1:8080`으로 접속합니다. AWS에 배포할 때도 `FLASK_SECRET_KEY`와 `CHALLENGE_FLAG`를 이미지에 넣지 말고 ECS 작업 정의나 App Runner 환경 변수/Secrets Manager로 주입해야 합니다.
-
 ## 페이지 구성
 
 - `/` 이름 입력
@@ -43,7 +42,6 @@ docker run --rm -p 8080:8080 `
 1. `CHALLENGE_FLAG` 환경 변수
 2. 프로젝트 루트의 `flag.txt`
 
-`flag.txt`는 `.gitignore`에 포함되어 있습니다. 실제 배포 시에는 파일보다 환경 변수를 권장합니다.
 
 ## CSTI
 
